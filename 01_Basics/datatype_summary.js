@@ -47,3 +47,24 @@ const myFunction = function(){
 }
 
 console.log(typeof outsideTemp); // object
+
+// ++++++++++++++++++++++++++++++++++++ MEMORY ++++++++++++++++++++++++++++++++++++
+
+// Stack (Primitive) => you get a copy of a variable
+// Heap (Non-Primitive) => you get the reference of the original variable
+
+let myYoutubeName = "snehaGumberdotcom";
+let anotherName = myYoutubeName;
+anotherName = "snehagdotcom";
+console.log(myYoutubeName);
+console.log(anotherName);
+
+
+let userOne = {
+    email: "user@google.com",
+    upi: "user@ybl"
+}
+let userTwo = userOne;
+userTwo.email = "sneha@google.com";
+console.log(userOne.email);
+console.log(userTwo.email);
