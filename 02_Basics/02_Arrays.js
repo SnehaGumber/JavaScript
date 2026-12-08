@@ -23,9 +23,9 @@ const real_another_array = another_array.flat(Infinity);
 
 // console.log(real_another_array);
 
-// console.log(Array.isArray("Sneha"));
-// console.log(Array.from("Sneha"));
-// console.log(Array.from({name: "Sneha"}));
+console.log(Array.isArray("Sneha"));
+console.log(Array.from("Sneha"));
+console.log(Array.from({name: "Sneha"}));
 // gives [] as we have to specify whose array we need to make of keys or values
 
 let score1 = 100;
