@@ -43,12 +43,24 @@ const users = [
 
 // console.log(users[1].email);
 
-console.log(tinderUser);
+// console.log(tinderUser);
 
 // console.log(Object.keys(tinderUser)); // return array datatype
 // console.log(Object.values(tinderUser)); 
 // console.log(Object.entries(tinderUser)); 
 
-console.log(tinderUser.hasOwnProperty('isLoggedIn'));
+// console.log(tinderUser.hasOwnProperty('isLoggedIn'));
 
+
+const course = {
+    coursename: "JS",
+    price: "999",
+    courseInstructor: "Rahul"
+}
+
+// object destructuring
+
+// const {courseInstructor} = course
+const {courseInstructor: instructor} = course
+console.log(instructor);
 
