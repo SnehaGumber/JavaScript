@@ -13,9 +13,9 @@ while(i < myArray.length){
     i++;
 }
 
-// do-while loop
+// do-while loop : executes at least once
 
-let score = 11;
+let score = 1;
 do{
     console.log(`Score is: ${score}`);
     score++;
